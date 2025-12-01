@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+
+<!--
+ // WEBSITE: https://themefisher.com
+ // TWITTER: https://twitter.com/themefisher
+ // FACEBOOK: https://www.facebook.com/themefisher
+ // GITHUB: https://github.com/themefisher/
+-->
+
+<html lang="en">
+<head>
+
+  <!-- ** Basic Page Needs ** -->
+  <meta charset="utf-8">
+  <title>Unusual Travels | Travel Agency</title>
+
+  <!-- ** Mobile Specific Metas ** -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Unusual Travels - Travel agency for visas, flights, hotels and tours.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="author" content="Unusual Travels">
+  <meta name="generator" content="Unusual Travels single page site v1.0">
+
+  <!-- theme meta -->
+  <meta name="theme-name" content="megakit" />
+
+  <!-- bootstrap.min css -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- Icon Font Css -->
+  <link rel="stylesheet" href="plugins/themify/css/themify-icons.css">
+  <link rel="stylesheet" href="plugins/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="plugins/magnific-popup/magnific-popup.css">
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="plugins/slick/slick.css">
+  <link rel="stylesheet" href="plugins/slick/slick-theme.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/themify-icons/0.1.2/css/themify-icons.css">
+
+  <!--Favicon-->
+  <link rel="icon" href="images/favicon.png" type="image/x-icon">
+
+  <!-- Unusual Travels overrides -->
+  <style>
+    :root {
+      --brand: #38B6FF;
+      --brand-dark: #1b6fa9;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .text-color {
+      color: var(--brand) !important;
+    }
+
+    .btn-main,
+    .btn-small,
+    .btn-transparent,
+    .btn-solid-border:hover {
+      background: var(--brand) !important;
+      border-color: var(--brand) !important;
+      color: #fff !important;
+    }
+
+    .btn-main:hover,
+    .btn-small:hover,
+    .btn-transparent:hover,
+    .btn-solid-border {
+      background: var(--brand-dark) !important;
+      border-color: var(--brand-dark) !important;
+      color: #fff !important;
+    }
+
+    a,
+    .btn-link {
+      color: var(--brand-dark);
+    }
+
+    a:hover,
+    .btn-link:hover {
+      color: #154b73;
+    }
+
+    /* Hero background supports image swapping */
+    .slider {
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      position: relative;
+    }
+
+    /* Use gradient overlay on hero for better contrast */
+    .slider:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.75;
+      background: linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0.25));
+    }
+
+    /* Typing effect */
+    .hero-typed-wrapper {
+      min-height: 3.4rem;
+    }
+
+    .typed-cursor {
+      display: inline-block;
+      margin-left: 2px;
+      animation: blinkCursor 0.8s infinite;
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Simple scroll-triggered animation helper (used with data-animate) */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    [data-animate].animated.fadeInUp {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Small logo in navbar if you add an image */
+    .navbar-brand img {
+      height: 40px;
+      width: auto;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<!-- Header Start -->
+<header class="navigation">
+  <div class="header-top ">
+    <div class="container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-2 col-md-4">
+          <!-- <div class="header-top-socials text-center text-lg-left text-md-left">
+            <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="whatsapp"><i class="fab fa-whatsapp"></i></a>
+          </div> -->
+        </div>
+        <div class="col-lg-10 col-md-8 text-center text-lg-right text-md-right">
+          <!-- <div class="header-top-info mb-2 mb-md-0">
+            <a href="tel:+44 7479 903195">Phone / WhatsApp : <span>+44 7479 903195</span></a>
+            <a href="mailto:info@unusualtravels.com"><i class="fas fa-envelope mr-2"></i><span>info@unusualtravels.com</span></a>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="navbar">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <nav class="navbar navbar-expand-lg px-0 py-4">
+            <a class="navbar-brand" href="#home">
+           <img src="images/logo.jpg" width="300" height="500" alt="Unusual Travels">
+              
+            </a>
+      
+            <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarsExample09"
+              aria-controls="navbarsExample09" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="fa fa-bars"></span>
+            </button>
+      
+            <div class="collapse navbar-collapse text-center" id="navbarsExample09">
+              <ul class="navbar-nav ml-auto">
+                <li class="nav-item active primary">
+                  <a class="nav-link" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#services">Services</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#testimonials">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact">Contact</a>
+                </li>
+              </ul>
+      
+              <div class="my-2 my-md-0 ml-lg-4 text-center">
+                <a href="#contact" class="btn btn-solid-border btn-round-full">Get Started</a>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Header Close -->
+
+<!-- Slider Start -->
+<section id="home" class="slider">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-9 col-md-10">
+				<div class="block">
+					<span class="d-block mb-3 text-white text-capitalize animated fadeInUp">
+            Your next journey starts here
+          </span>
+					<h1 class="mb-4 hero-typed-wrapper">
+            <span id="hero-typed" class="animated fadeInUp"></span>
+            <span class="typed-cursor">|</span>
+          </h1>
+					<p class="mb-4 text-white animated fadeInUp">
+            Unusual Travels is a travel agency helping you with visas, flights, hotels and guided tours so you can explore the world with confidence.
+          </p>
+					<a href="#contact"  class="btn btn-main animated fadeInUp btn-round-full" aria-label="Plan your trip">
+            Plan Your Trip<i class="btn-icon fa fa-angle-right ml-2"></i>
+          </a>
+        
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Section Intro Start -->
+
+<section class="section intro">
+	<div class="container">
+		<div class="row ">
+			<div class="col-lg-8">
+				<div class="section-title" data-animate>
+					<span class="h6 text-color">We are your travel experts</span>
+					<h2 class="mt-3 content-title">
+            We design stress-free trips with visas, flights, hotels and tours handled for you.
+					</h2>
+				</div>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-lg-4 col-md-6 col-12">
+				<div class="intro-item mb-5 mb-lg-0" data-animate>
+					<i class="ti-id-badge color-one text-primary"></i>
+					<h4 class="mt-4 mb-3">Visa &amp; Travel Documents</h4>
+					<p>Clear guidance on visa types, requirements and supporting documents so your applications are accurate and complete.</p>
+				</div>
+			</div>
+			<div class="col-lg-4 col-md-6">
+				<div class="intro-item mb-5 mb-lg-0" data-animate>
+					<i class="ti-plane color-one"></i>
+					<h4 class="mt-4 mb-3">Flights &amp; Connections</h4>
+					<p>We compare airlines and routes to get you convenient flights and good fares that match your schedule and budget.</p>
+				</div>
+			</div>
+			<div class="col-lg-4 col-md-12">
+				<div class="intro-item" data-animate>
+					<i class="ti-home color-one text-primary"></i>
+					<h4 class="mt-4 mb-3">Hotels &amp; Local Support</h4>
+					<p>Comfortable stays in handpicked hotels and apartments, plus guidance on transfers, tours and things to do.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Section Intro END -->
+<!-- Section About Start -->
+
+<section id="about" class="section about position-relative">
+	<div class="bg-about"></div>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-6 offset-lg-6 offset-md-0">
+				<div class="about-item" data-animate>
+					<span class="h6 text-color">About Unusual Travels</span>
+					<h2 class="mt-3 mb-4 position-relative content-title">
+            We make global travel simple, safe and unforgettable.
+          </h2>
+					<div class="about-content">
+						<h4 class="mb-3 position-relative">Your trusted travel agency</h4>
+						<p class="mb-3">
+              Unusual Travels is a full–service travel agency helping individuals, families and groups
+              explore the world without stress. From visa applications to flight bookings and hotel
+              reservations, we handle the details so you can focus on the experience.
+            </p>
+            <p class="mb-5">
+              Whether you&apos;re travelling for tourism, study, work or relocation, our team guides you
+              through each step with clear, honest advice and personalised support.
+            </p>
+
+						<a href="#services" class="btn btn-main btn-round-full">View Our Services</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Section About End -->
+<!-- section Counter Start -->
+<section class="section counter">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="counter-item text-center mb-5 mb-lg-0" data-animate>
+					<h3 class="mb-0"><span class="counter-stat font-weight-bold">850</span> +</h3>
+					<p class="text-muted">Trips Planned</p>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="counter-item text-center mb-5 mb-lg-0" data-animate>
+					<h3 class="mb-0"><span class="counter-stat font-weight-bold">1200</span> +</h3>
+					<p class="text-muted">Happy Travellers</p>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="counter-item text-center mb-5 mb-lg-0" data-animate>
+					<h3 class="mb-0"><span class="counter-stat font-weight-bold">39</span></h3>
+					<p class="text-muted">Countries Covered</p>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 col-sm-6">
+				<div class="counter-item text-center" data-animate>
+					<h3 class="mb-0"><span class="counter-stat font-weight-bold">25</span> +</h3>
+					<p class="text-muted">Partner Airlines &amp; Hotels</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- section Counter End  -->
+
+<!--  Section Services Start -->
+<section id="services" class="section service border-top">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-lg-7 text-center">
+				<div class="section-title" data-animate>
+					<span class="h6 text-color">Our Services</span>
+					<h2 class="mt-3 content-title">Everything you need for a smooth, stress-free trip.</h2>
+				</div>
+			</div>
+		</div>
+
+		<div class="row justify-content-center">
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5" data-animate>
+					<i class="ti-id-badge"></i>
+					<h4 class="mb-3">Visa Application Support</h4>
+					<p>
+            Guidance on visa requirements, document checklists and application process for tourism, study,
+            work and family visits.
+          </p>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5" data-animate>
+					<i class="ti-plane"></i>
+					<h4 class="mb-3">Flight Bookings</h4>
+					<p>
+            One-way, return and multi-city flight options with routes and airlines that best fit your plans
+            and budget.
+          </p>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5" data-animate>
+					<i class="ti-home"></i>
+					<h4 class="mb-3">Hotel &amp; Accommodation</h4>
+					<p>
+            Reservations in safe, convenient locations — from budget stays to premium hotels and serviced
+            apartments.
+          </p>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5 mb-lg-0" data-animate>
+					<i class="ti-map-alt"></i>
+					<h4 class="mb-3">Guided Tours &amp; Activities</h4>
+					<p>
+            Curated experiences, airport transfers and local tours tailored to your interests at each destination.
+          </p>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5 mb-lg-0" data-animate>
+					<i class="ti-briefcase"></i>
+					<h4 class="mb-3">Student &amp; Work Travel</h4>
+					<p>
+            Specialised support for students and professionals relocating abroad, including pre-departure guidance.
+          </p>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 col-sm-6">
+				<div class="service-item mb-5 mb-lg-0" data-animate>
+					<i class="ti-user"></i>
+					<h4 class="mb-3">Group &amp; Corporate Trips</h4>
+					<p>
+            Planning for group holidays, conferences and retreats with coordinated flights, stays and logistics.
+          </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!--  Section Services End -->
+
+<!-- Section Cta Start -->
+<section class="section cta">
+	<div class="container">
+		<div class="row">
+			<div class="col-xl-5 col-lg-6">
+				<div class="cta-item bg-white p-5 rounded" data-animate>
+					<span class="h6 text-color">We plan for you</span>
+					<h2 class="mt-2 mb-4">Ready to plan your next trip?</h2>
+					<p class="lead mb-4">
+            Share your destination, dates and budget. Our team will respond with options, requirements and next steps.
+          </p>
+					<h3><i class="ti-mobile mr-3 text-color"></i>+44 7479 903195</h3>
+          <p class="mb-0"><i class="ti-email mr-3 text-color"></i>info@unusualtravels.com</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!--  Section Cta End-->
+
+<!-- Section Testimonial Start -->
+<section id="testimonials" class="section testimonial">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-7 ">
+				<div class="section-title" data-animate>
+					<span class="h6 text-color">Clients testimonial</span>
+					<h2 class="mt-3 content-title">What travellers say about Unusual Travels</h2>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="row testimonial-wrap">
+			<div class="testimonial-item position-relative">
+				<i class="ti-quote-left text-color"></i>
+
+				<div class="testimonial-item-content">
+					<p class="testimonial-text">
+            Unusual Travels handled my visa, flights and hotel for my first Europe trip. Everything was smooth and well explained.
+          </p>
+
+					<div class="testimonial-author">
+						<h5 class="mb-0 text-capitalize">Thomas Johnson</h5>
+						<p>Client</p>
+					</div>
+				</div>
+			</div>
+			<div class="testimonial-item position-relative">
+				<i class="ti-quote-left text-color"></i>
+
+				<div class="testimonial-item-content">
+					<p class="testimonial-text">
+            They were very responsive on WhatsApp and helped me compare different routes and dates to save money.
+          </p>
+
+					<div class="testimonial-author">
+						<h5 class="mb-0 text-capitalize">Mickel Hussy</h5>
+						<p>Client</p>
+					</div>
+				</div>
+			</div>
+			<div class="testimonial-item position-relative">
+				<i class="ti-quote-left text-color"></i>
+
+				<div class="testimonial-item-content">
+					<p class="testimonial-text">
+            I used Unusual Travels for my study visa process. The document checklist and guidance were very clear.
+          </p>
+
+					<div class="testimonial-author">
+						<h5 class="mb-0 text-capitalize">James Watson</h5>
+						<p>Client</p>
+					</div>
+				</div>
+			</div>
+			<div class="testimonial-item position-relative">
+				<i class="ti-quote-left text-color"></i>
+
+				<div class="testimonial-item-content">
+					<p class="testimonial-text">
+            Great experience! I will definitely use them again for my next holiday trip.
+          </p>
+
+					<div class="testimonial-author">
+						<h5 class="mb-0 text-capitalize">Sarah Lee</h5>
+						<p>Client</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Section Testimonial End -->
+
+<section class="section latest-blog bg-2">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-lg-7 text-center">
+				<div class="section-title">
+					<span class="h6 text-color">Travel Tips</span>
+					<h2 class="mt-3 content-title text-white">Latest articles to help you travel smarter</h2>
+				</div>
+			</div>
+		</div>
+
+		<div class="row justify-content-center">
+			<div class="col-lg-4 col-md-6 mb-5">
+				<div class="card bg-transparent border-0">
+					<img loading="lazy" src="images/img4.jpeg" alt="blog" class="img-fluid rounded">
+
+					<div class="card-body mt-2">
+						<div class="blog-item-meta">
+							<a href="#" class="text-white-50">Visas<span class="ml-2 mr-2">/</span></a>
+							<a href="#" class="text-white-50">Travel<span class="ml-2">/</span></a>
+							<a href="#" class="text-white-50 ml-2"><i class="fa fa-user mr-2"></i>admin</a>
+						</div>
+
+						<h3 class="mt-3 mb-5 lh-36"><a href="#" class="text-white">How to prepare documents for your visa interview</a></h3>
+
+						<a href="#" class="btn btn-small btn-solid-border btn-round-full text-white">Learn More</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 mb-5">
+				<div class="card border-0 bg-transparent">
+					<img loading="lazy" src="images/img5.jpeg" alt="blog" class="img-fluid rounded">
+
+					<div class="card-body mt-2">
+						<div class="blog-item-meta">
+							<a href="#" class="text-white-50">Flights<span class="ml-2 mr-2">/</span></a>
+							<a href="#" class="text-white-50">Planning<span class="ml-2">/</span></a>
+							<a href="#" class="text-white-50 ml-2"><i class="fa fa-user mr-2"></i>admin</a>
+						</div>
+
+						<h3 class="mt-3 mb-5 lh-36"><a href="#" class="text-white">Tips for finding convenient and affordable routes</a>
+						</h3>
+
+						<a href="#" class="btn btn-small btn-solid-border btn-round-full text-white">Learn More</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-lg-4 col-md-6 mb-5">
+				<div class="card border-0 bg-transparent">
+					<img loading="lazy" src="images/img3.jpeg" alt="blog" class="img-fluid rounded">
+
+					<div class="card-body mt-2">
+						<div class="blog-item-meta">
+							<a href="#" class="text-white-50">Destinations<span class="ml-2 mr-2">/</span></a>
+							<a href="#" class="text-white-50">Guides<span class="ml-2">/</span></a>
+							<a href="#" class="text-white-50 ml-2"><i class="fa fa-user mr-2"></i>admin</a>
+						</div>
+
+						<h3 class="mt-3 mb-5 lh-36"><a href="#" class="text-white">Top unusual destinations to add to your list</a></h3>
+
+						<a href="#" class="btn btn-small btn-solid-border btn-round-full text-white">Learn More</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="mt-70 position-relative">
+	<div class="container">
+		<div class="cta-block-2 bg-gray p-5 rounded border-1" data-animate>
+			<div class="row justify-content-center align-items-center ">
+				<div class="col-lg-7">
+					<span class="text-color">For every type of traveller</span>
+					<h2 class="mt-2 mb-4 mb-lg-0">Entrust your travel plans to our team of professionals</h2>
+				</div>
+				<div class="col-lg-4">
+					<a href="#contact" class="btn btn-main btn-round-full float-lg-right ">Contact Us</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- New Contact Section -->
+<section id="contact" class="section mt-70">
+  <div class="container">
+    <div class="row justify-content-start">
+      <div class="col-lg-7">
+        <div class="section-title" data-animate>
+          <span class="h6 text-color">Contact Us</span>
+          <h2 class="mt-3 content-title">Ready to start your journey with Unusual Travels?</h2>
+          <p class="mt-3">
+            Call or message us on WhatsApp, or send an email with your travel plans. We&apos;ll respond
+            with options, requirements and a clear next step.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-lg-5 mb-4">
+        <div class="p-4 bg-white rounded shadow-sm" data-animate>
+          <h4 class="mb-3">Get in touch</h4>
+          <p class="mb-2"><strong>Phone / WhatsApp:</strong> +44 7479 903195  </p>
+          <p class="mb-0"><strong>Email:</strong> info@unusualtravels.com</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="contact-form" data-animate>
+     <form id="contactForm">
+  <div class="row">
+    <div class="col-md-6">
+      <div class="form-group">
+        <input id="name" name="name" type="text" class="form-control" placeholder="Your name">
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="form-group">
+        <input id="email" name="email" type="email" class="form-control" placeholder="Your email">
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="form-group">
+        <input id="phone" name="phone" type="text" class="form-control" placeholder="Phone / WhatsApp">
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="form-group">
+        <input id="destination" name="destination" type="text" class="form-control" placeholder="Destination / Country">
+      </div>
+    </div>
+    <div class="col-md-12">
+      <div class="form-group-2 mb-4">
+        <textarea id="message" name="message" class="form-control" rows="4" placeholder="Share your travel plans, dates and questions..."></textarea>
+      </div>
+
+      <button class="btn btn-main btn-round-full btn-block" type="submit">Send Enquiry via WhatsApp</button>
+    </div>
+  </div>
+</form>
+
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-6 col-sm-6">
+        <div class="widget">
+          <h4 class="text-capitalize mb-4">Company</h4>
+
+          <ul class="list-unstyled footer-menu lh-35">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#contact">Support</a></li>
+            <li><a href="#contact">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-sm-6">
+        <div class="widget">
+          <h4 class="text-capitalize mb-4">Quick Links</h4>
+
+          <ul class="list-unstyled footer-menu lh-35">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-6 mx-auto">
+        <div class="widget">
+          <h4 class="text-capitalize mb-4">Subscribe</h4>
+          <p>Subscribe to get travel tips, news and resources.</p>
+
+          <form action="#" class="sub-form">
+            <input type="text" class="form-control mb-3" placeholder="Email address ...">
+            <a href="#" class="btn btn-main btn-small">Subscribe</a>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-sm-6">
+        <div class="widget">
+          <div class="logo mb-4">
+            <h3>Unusual<span>Travels</span></h3>
+          </div>
+          <h6><a href="mailto:info@unusualtravels.com">info@unusualtravels.com</a></h6>
+          <a href="tel:+447479903195"><span class="text-color h4">+44 7479 903195</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-btm pt-4">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="copyright">
+            Copyright &copy; 2025 Unusual Travels. 
+          </div>
+        </div>
+        <div class="col-lg-6 text-left text-lg-right">
+          <ul class="list-inline footer-socials">
+            <li class="list-inline-item"><a href="#"><i class="fab fa-facebook-f mr-2"></i>Facebook</a></li>
+            <li class="list-inline-item"><a href="#"><i class="fab fa-instagram mr-2"></i>Instagram</a></li>
+            <li class="list-inline-item"><a href="#"><i class="fab fa-whatsapp mr-2 "></i>WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!--Scroll to top-->
+<div id="scroll-to-top" class="scroll-to-top">
+  <span class="icon fa fa-angle-up"></span>
+</div>
+
+
+<!-- 
+Essential Scripts
+=====================================-->
+<!-- Main jQuery -->
+<script src="plugins/jquery/jquery.min.js"></script>
+<!-- Bootstrap 4.3.1 -->
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<!--  Magnific Popup-->
+<script src="plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
+<!-- Slick Slider -->
+<script src="plugins/slick/slick.min.js"></script>
+<!-- Counterup -->
+<script src="plugins/counterup/jquery.waypoints.min.js"></script>
+<script src="plugins/counterup/jquery.counterup.min.js"></script>
+
+<!-- Google Map (optional) -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCcABaamniA6OL5YvYSpB3pFMNrXwXnLwU" defer></script>
+<script src="plugins/google-map/map.js" defer></script>
+
+<script src="js/script.js"></script>
+
+<!-- Unusual Travels: typing effect + scroll animations + hero background carousel -->
+<script>
+  // Typing effect + background carousel
+  document.addEventListener('DOMContentLoaded', function () {
+    var typedEl = document.getElementById('hero-typed');
+    if (!typedEl) return;
+
+    var phrases = [
+      'Your next trip starts here',
+      'Visas, flights and hotels made easy',
+      'Discover unusual destinations worldwide'
+    ];
+
+    // Background images for each phrase (use your own hero images here)
+    var heroBackgrounds = [
+      'images/img1.jpeg',
+      'images/img2.jpeg',
+      'images/img3.jpeg'
+    ];
+
+    var sliderEl = document.querySelector('.slider');
+    var current = 0;
+    var index = 0;
+    var deleting = false;
+    var typingSpeed = 80;
+    var deletingSpeed = 40;
+    var holdTime = 1500;
+
+    // Set initial background
+    if (sliderEl && heroBackgrounds.length > 0) {
+      sliderEl.style.backgroundImage = 'url(' + heroBackgrounds[0] + ')';
+    }
+
+    function updateBackground() {
+      if (!sliderEl || heroBackgrounds.length === 0) return;
+      var bg = heroBackgrounds[current % heroBackgrounds.length];
+      sliderEl.style.backgroundImage = 'url(' + bg + ')';
+    }
+
+    function typeLoop() {
+      var text = phrases[current];
+
+      if (!deleting) {
+        index++;
+        if (index === text.length + 1) {
+          // finished typing a phrase, pause, then start deleting
+          deleting = true;
+          setTimeout(typeLoop, holdTime);
+          return;
+        }
+      } else {
+        index--;
+        if (index === 0) {
+          // finished deleting, move to next phrase and change background
+          deleting = false;
+          current = (current + 1) % phrases.length;
+          updateBackground();
+        }
+      }
+
+      typedEl.textContent = text.substring(0, index);
+      setTimeout(typeLoop, deleting ? deletingSpeed : typingSpeed);
+    }
+
+    typeLoop();
+  });
+
+  
+
+  // Scroll-triggered fadeInUp using animate.css
+  function handleScrollAnimations() {
+    var elements = document.querySelectorAll('[data-animate]');
+    var triggerBottom = window.innerHeight * 0.9;
+
+    elements.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top < triggerBottom && !el.classList.contains('animated')) {
+        el.classList.add('animated', 'fadeInUp');
+      }
+    });
+	    // 💬 WhatsApp form submit
+    var contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var name = document.getElementById('name').value || '';
+        var email = document.getElementById('email').value || '';
+        var phone = document.getElementById('phone').value || '';
+        var destination = document.getElementById('destination').value || '';
+        var message = document.getElementById('message').value || '';
+
+        var text =
+          'New travel enquiry from Unusual Travels website:%0A%0A' +
+          'Name: ' + encodeURIComponent(name) + '%0A' +
+          'Email: ' + encodeURIComponent(email) + '%0A' +
+          'Phone / WhatsApp: ' + encodeURIComponent(phone) + '%0A' +
+          'Destination / Country: ' + encodeURIComponent(destination) + '%0A' +
+          'Message: ' + encodeURIComponent(message);
+
+        // WhatsApp number must be digits only, no + or spaces
+        var whatsappNumber = '447479903195';
+
+        var url = 'https://wa.me/' + whatsappNumber + '?text=' + text;
+
+        window.open(url, '_blank');
+      });
+    }
+ 
+
+  }
+
+
+  window.addEventListener('scroll', handleScrollAnimations);
+  window.addEventListener('load', handleScrollAnimations);
+</script>
+
+</body>
+</html>
