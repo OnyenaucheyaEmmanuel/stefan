@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Block admin or private folders (if they exist)
+Disallow: /admin/
+Disallow: /backend/
+Disallow: /cgi-bin/
+
+# Sitemap location
+Sitemap: https://unusualtravels.com.ng/sitemap.xml

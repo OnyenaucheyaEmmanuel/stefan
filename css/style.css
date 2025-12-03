@@ -105,7 +105,7 @@ input[type=email]:focus, input[type=password]:focus, input[type=text]:focus, inp
 }
 
 .btn-main, .btn-small, .btn-transparent {
-  background: rgb(247, 87, 87);
+  background: #2179ca;
   color: #fff;
   transition: all 0.2s ease;
 }
@@ -620,7 +620,7 @@ ul.dropdown-menu li {
   top: 0px;
   width: 45%;
   min-height: 650px;
-  background: url("../images/img5.jpeg") no-repeat;
+  background: url("../images/img6.jpg") no-repeat;
   background-size: cover;
 }
 
@@ -726,13 +726,13 @@ ul.dropdown-menu li {
 }
 
 .cta {
-  background: url("../images/img1.jpeg") fixed 50% 50%;
+  background: url("../images/img1.jpg") fixed 50% 50%;
   background-size: cover;
   padding: 120px 0px;
 }
 
 .cta-block {
-  background: url("../images/img2.jpeg") no-repeat;
+  background: url("../images/img2.jpg") no-repeat;
   background-size: cover;
 }
 
@@ -1032,7 +1032,7 @@ h3.quote::before {
   font-size: 12px;
 }
 .post-comments .comment-button {
-  color: rgb(247, 87, 87);
+  color: rgb(87, 98, 247);
   display: inline-block;
   margin-left: 5px;
   font-size: 12px;
